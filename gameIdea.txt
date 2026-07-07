@@ -1,0 +1,24 @@
+Core Idea
+- place hex abilities on the grid and chain them together to defeat enemies
+- grid (for simplicity)
+- enemies chase you
+- given hex abilities
+	- select the hex ability with number keys
+	- press space to place it at players current grid
+
+- everything is set on a clock, that speeds up overtime
+- when the clock ticks:
+	- you move in the pre-selected direction, 
+	- enemies move towards you, 
+	- new pickups spawn on the grid,
+
+
+SFX Wishlist
+- clock ticking sound
+- change colour sound
+
+
+Hex Types
+- Spread Hex (expands the area of the hex)
+- Harm Hex (increases damage by 1)
+- 
