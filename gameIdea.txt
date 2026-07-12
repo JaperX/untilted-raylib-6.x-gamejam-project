@@ -14,11 +14,26 @@ Core Idea
 
 
 SFX Wishlist
-- clock ticking sound
-- change colour sound
+- MOVE SFX 
+- BACKGROUND MUSIC Y 
+- ENEMY TAKE DAMAGE SFX
+- PLAYER TAKE DAMAGE SFX
+- ACTIVATE HEX SFX
+
+- PICKUP HEART SFX
+- pass round SFX
+- lose SFX
 
 
 Hex Types
 - Spread Hex (expands the area of the hex)
 - Harm Hex (increases damage by 1)
 - 
+
+
+TODO
+- cooldown on placing hexes
+- when enemy dies swap to dead sprite
+- activated cells are highlighted
+- make enemy damage scale with the size of the hex chain
+- SFX

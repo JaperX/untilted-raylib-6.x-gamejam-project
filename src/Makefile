@@ -32,10 +32,10 @@ PLATFORM              ?= PLATFORM_DESKTOP
 PROJECT_NAME          ?= raylib_game
 PROJECT_VERSION       ?= 1.0
 PROJECT_BUILD_PATH    ?= .
-PROJECT_SOURCE_FILES  ?= raylib_game.c
+PROJECT_SOURCE_FILES  ?= raylib_game.c cell.c grid.c player.c enemy.c
 
 # raylib library variables
-RAYLIB_PATH           ?= C:/raylib/raylib
+RAYLIB_PATH           ?= C:/Users/jaspe/Desktop/raylib/raylib
 RAYLIB_INCLUDE_PATH   ?= $(RAYLIB_PATH)/src
 RAYLIB_LIB_PATH       ?= $(RAYLIB_PATH)/src
 
@@ -95,7 +95,7 @@ endif
 
 ifeq ($(PLATFORM),PLATFORM_WEB)
     # Emscripten required variables
-    EMSDK_PATH         ?= C:/raylib/emsdk
+    EMSDK_PATH         ?= C:/emsdk
     EMSCRIPTEN_PATH    ?= $(EMSDK_PATH)/upstream/emscripten
     CLANG_PATH          = $(EMSDK_PATH)/upstream/bin
     PYTHON_PATH         = $(EMSDK_PATH)/python/3.13.3_64bit
@@ -165,7 +165,7 @@ else
 endif
 
 ifeq ($(BUILD_MODE),DEBUG)
-    CFLAGS += -g -D_DEBUG
+    CFLAGS += -O0 -g3 -D_DEBUG
 else
     ifeq ($(PLATFORM),PLATFORM_WEB)
         ifeq ($(BUILD_WEB_ASYNCIFY),TRUE)
@@ -255,7 +255,7 @@ ifeq ($(PLATFORM),PLATFORM_WEB)
 
     # Add debug mode flags if required
     ifeq ($(BUILD_MODE),DEBUG)
-        LDFLAGS += -sASSERTIONS=1 --profiling
+        LDFLAGS += -sASSERTIONS=2 -sSTACK_OVERFLOW_CHECK=2 --profiling
     endif
 
     # Define a custom shell .html and output extension
