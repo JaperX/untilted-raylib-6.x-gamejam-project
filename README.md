@@ -10,11 +10,13 @@ if an enemy is inside this area, they will die.
 Survive as many rounds as possible.
 
 Made using raylib in C for the [raylib 6.x gamejam](https://itch.io/jam/raylib-6x-gamejam).
+
+You can play it in the web here: https://japerx.itch.io/grid-hex
 ### Controls
 
 Keyboard:
- - $WASD to move
- - $SPACE to activate hexes
+ - **WASD**  ->  move
+ - **SPACE**  ->  activate hexes
 
 ### Developers
  - I made everything :)
