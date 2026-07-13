@@ -359,7 +359,16 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\src\raylib_game.c" />
+    <ClCompile Include="..\..\..\src\raylib_game.c">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release.DLL|Win32'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug.DLL|Win32'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release.DLL|x64'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug.DLL|x64'">C:\Users\jaspe\Desktop\raylib\raylib\src;$(SolutionDir)..\..\..\out\build\x64-Debug\_deps\raylib-src\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="..\..\..\src\raylib_game.rc" />
