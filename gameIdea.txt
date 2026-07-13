@@ -1,5 +1,4 @@
-Core Idea
-- place hex abilities on the grid and chain them together to defeat enemies
+- combine two hex colour values 
 - grid (for simplicity)
 - enemies chase you
 - given hex abilities

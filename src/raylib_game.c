@@ -158,6 +158,8 @@ static void OnGameTick();
 //------------------------------------------------------------------------------------
 // Program main entry point
 //------------------------------------------------------------------------------------
+
+
 int main(void)
 {
 #if !defined(_DEBUG)
@@ -219,6 +221,23 @@ int main(void)
     emscripten_set_main_loop(UpdateDrawFrame, 60, 1);
 #else
     SetTargetFPS(60);     // Set our game frames-per-second
+
+	int currentCellIndex = 0;
+    //generate the grid
+    printf("Generating Grid \n");
+    for (int x = 0; x < screenWidth; x += CELL_SIZE){
+        for (int y = 0; y < screenHeight; y += CELL_SIZE){
+			grid[currentCellIndex] = CreateCell((Vector2) { x, y }, CELL_SIZE);
+            currentCellIndex++;
+        }
+    }
+
+    //create the player
+    player = CreatePlayer((Vector2) { 0, 0 }, LoadTexture(playerSpriteFilePath));
+    //load the players texture
+    Texture2D playerTexture = LoadTexture(playerSpriteFilePath);
+    player.sprite = playerTexture;
+
 
     // Main game loop
     while (!WindowShouldClose())    // Detect window close button
